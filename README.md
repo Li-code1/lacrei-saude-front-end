@@ -2,8 +2,8 @@
 
 Aplicação com duas páginas (**Início** e **Buscar atendimento**) feita em **Next.js 15 (App Router) + TypeScript + Styled-Components**, seguindo os princípios do Marsha Design System da Lacrei Saúde.
 
-- **Deploy:**
-- **Trilha:** _Voluntariado ou Tech Lead_
+- **Deploy:** https://lacrei-saude-front-end.vercel.app
+- **Trilha:** Front-end
 
 ## Rodar localmente
 
