@@ -1,0 +1,8 @@
+[
+  { "id": "1", "name": "Dra. Helena Duarte (fictícia)", "specialty": "Psicologia", "modality": "Online", "city": "São Paulo, SP", "about": "Atendimento acolhedor e livre de preconceitos, com foco em saúde mental e autoestima." },
+  { "id": "2", "name": "Dr. Caio Ferraz (fictício)", "specialty": "Clínica geral", "modality": "Presencial", "city": "Rio de Janeiro, RJ", "about": "Consultas de rotina, acompanhamento de saúde integral e encaminhamentos respeitosos." },
+  { "id": "3", "name": "Dra. Maira Costa (fictícia)", "specialty": "Endocrinologia", "modality": "Online", "city": "Belo Horizonte, MG", "about": "Acompanhamento hormonal com escuta atenta e linguagem acessível." },
+  { "id": "4", "name": "Dr. Iuri Nascimento (fictício)", "specialty": "Psiquiatria", "modality": "Online", "city": "Salvador, BA", "about": "Cuidado em saúde mental com ética, sigilo e respeito à identidade de cada pessoa." },
+  { "id": "5", "name": "Dra. Laís Moreira (fictícia)", "specialty": "Ginecologia", "modality": "Presencial", "city": "Curitiba, PR", "about": "Atendimento ginecológico inclusivo, sem suposições sobre corpos e vivências." },
+  { "id": "6", "name": "Dr. Tales Andrade (fictício)", "specialty": "Clínica geral", "modality": "Online", "city": "Recife, PE", "about": "Telemedicina com orientação clara e acompanhamento contínuo." }
+]
