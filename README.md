@@ -11,7 +11,7 @@ Aplicação com duas páginas (**Início** e **Buscar atendimento**) feita em **
 | Início (desktop) | Buscar atendimento (desktop) |
 | --- | --- |
 | ![Página inicial no desktop](docs/home-desktop.jpg) | ![Página de busca no desktop](docs/buscar-desktop.jpg) |
-Testes com NVDA
+
 
 ## Rodar localmente
 
