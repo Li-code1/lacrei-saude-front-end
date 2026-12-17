@@ -5,6 +5,14 @@ Aplicação com duas páginas (**Início** e **Buscar atendimento**) feita em **
 - **Deploy:** https://lacrei-saude-front-end.vercel.app
 - **Trilha:** Front-end
 
+
+## Capturas de tela
+
+| Início (desktop) | Buscar atendimento (desktop) |
+| --- | --- |
+| ![Página inicial no desktop](docs/home-desktop.jpg) | ![Página de busca no desktop](docs/buscar-desktop.jpg) |
+Testes com NVDA
+
 ## Rodar localmente
 
 ```bash
@@ -55,6 +63,25 @@ npm run test:coverage
 - Mobile-first: menu recolhível no mobile, grade de 1, 2 e 3 colunas.
 - Contraste: o verde `#018762` com texto branco tem cerca de 4,5:1 (limite AA), por isso links de texto usam o tom mais escuro `#016B4E`.
 
+## Teste com leitor de tela
+
+Teste básico feito com o **NVDA** (Windows, Chrome) no site publicado. O Visualizador de Fala do NVDA registrou a leitura de:
+
+- o título de cada página ("Lacrei Saúde — cuidado com acolhimento" e "Buscar atendimento — Lacrei Saúde");
+- o link da página atual, anunciado como "página atual";
+- o texto alternativo da ilustração da página inicial;
+- o nome e a cidade dos cards de profissionais (ex.: "Dr. Caio Ferraz (fictício)" e "Rio de Janeiro, RJ").
+
+![Visualizador de Fala do NVDA durante o teste](docs/nvda.jpg)
+
+Em um segundo teste na página **Buscar atendimento**, o NVDA anunciou o título como "título nível 1 Buscar atendimento", leu o parágrafo de apoio ("Filtre por nome, cidade ou especialidade...") e leu, nos cards, o nome do profissional, a especialidade e a modalidade (ex.: "Dra. Laís Moreira (fictícia)", "Psicologia", "Online").
+
+![Visualizador de Fala do NVDA na página de busca](docs/nvda-busca.jpg)
+
+Os estados dos controles (`aria-expanded`, `role="status"`) também são verificados nos testes automatizados. Como teste complementar, a leitura em voz alta do Chrome na página de busca leu o título, o texto de apoio e a dica do campo em ordem lógica.
+
+![Leitura em voz alta do Chrome na página de busca](docs/leitura-em-voz-alta.jpg)
+
 ## Notas de Lighthouse
 
 Medição local (`localhost:3000`, modo Mobile, aba anônima):
@@ -69,6 +96,8 @@ Medição local (`localhost:3000`, modo Mobile, aba anônima):
 ![Relatório do Lighthouse (medição local)](docs/lighthouse-local.jpg)
 
 _Medição no deploy público (Vercel):_ Performance: 90 / Acessibilidade: 100
+
+![Relatório do Lighthouse no deploy da Vercel](docs/lighthouse-vercel.jpg)
 
 ## Justificativas visuais e técnicas
 
